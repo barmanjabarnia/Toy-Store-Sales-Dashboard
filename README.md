@@ -27,7 +27,7 @@ An executive-level analytical report built in Power BI to evaluate revenue perfo
 
 ## 2. Store Performance & Regional Drill-Through
 
-![Store Performance](Screenshot%202026-12-03%20194516.webp)
+![Store Performance](StorePerformance.png)
 
 ### Regional Distribution & Channel Mix
 - **Downtown Dominance:** Captures **56.9%** of store network sales, followed by Commercial corridors (**22.7%**) and Residential zones (**11.5%**).
@@ -43,8 +43,8 @@ An executive-level analytical report built in Power BI to evaluate revenue perfo
 
 ### Interactive Map Tooltip & City Drill-Through
 
-![City Drill-Through - Oaxaca](Screenshot%202026-12-03%20194623.webp)
-![City Drill-Through - Hermosillo](Screenshot%202026-12-03%20194606.webp)
+![City Tool-Tip - Oaxaca](StorePerformanceToolTip.png)
+![City Drill-Through - Hermosillo](DetailofCities.png)
 
 - **Hover Tooltip (Local Context):** Hovering over regional clusters exposes local revenue splits and monthly seasonality without cluttering the screen.
 - **Drill-Through (Root-Cause Investigation):**
@@ -56,7 +56,7 @@ An executive-level analytical report built in Power BI to evaluate revenue perfo
 
 ## 3. Product Portfolio & Custom Visual Indicators
 
-![Products Performance](ToystoreProducts.webp)
+![Products Performance](ToystoreProducts.png)
 
 ### Revenue vs. Volume Dynamics
 - **Volume Drivers vs. Profit Drivers:** High-volume items like *Barrel O' Slime* (61.2K units sold) generate healthy traffic, but premium products like *Lego Bricks* ($1.06M YTD revenue) and *Colorbuds* ($0.23M YTD profit) drive enterprise liquidity.
