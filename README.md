@@ -6,7 +6,7 @@ An executive-level analytical report built in Power BI to evaluate revenue perfo
 
 ## 1. Executive Overview
 
-![Dashboard Overview](dashboard-overview.webp)
+![Dashboard Overview](dashboard-overview.png)
 
 ### Key Performance Indicators (YoY Analysis)
 - **Top-Line Growth:** Revenue expanded by **+30.86%** ($6.96M vs. $5.32M LY).
